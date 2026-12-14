@@ -53,55 +53,35 @@
 .goal{
     font-size: 25px;
 }
+.tasks{
+    position: static;
+    height:20%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
 .task{
-    position: absolute;
-    width:200px;
+    position: static;
+    max-width:200px;
     border:3px solid rgb(28, 51, 28);
     border-radius: 16px;
-    height: 200px;
+    min-height: 15%;
     background-color: rgb(1, 95, 37);
+    display: inline;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin: 20px;
+    padding: 10px;
+    
 }
-.task-1{
-    left: 480px;
+@media (max-width: 900px){
+    .tasks{
+        flex-wrap: wrap;
+    }
 }
-.card-1{
-    left: 480px;
-}
-.card-1:hover{
-    opacity: 0;
-    transition: opacity 0.5s;
-}
-.task-2{
-    left:1190px;
-}
-.card-2{
-    left:1190px;
-}
-.card-2:hover{
-    opacity: 0;
-    transition: opacity 0.5s;
-}
-.task-3{
-    left:950px;
-}
-.card-3{
-    left:950px;
-}
-.card-3:hover{
-    opacity: 0;
-    transition: opacity 0.5s;
-}
-.task-4{
-    left:720px;
-}
-.card-4{
-    left:720px;
-}
-.card-4:hover{
-    opacity: 0;
-    transition: opacity 0.5s;
-}
-
 .card{
     position: absolute;
     width:200px;
@@ -110,4 +90,16 @@
     height: 200px;
     z-index: 1;
     background-color: rgb(1, 95, 37);
+}
+.ins-body a{
+    border: #9b9b8c solid 3px;
+    border-radius: 10px;
+}
+/* 0000000000000000000000000000000 Глава 1 000000000000000000000000000000000000000000*/
+.blockCHP1{
+    max-width: 45%;
+    height: 60%;
+}
+.blockCHP1 p{
+    text-align: left;
 }
